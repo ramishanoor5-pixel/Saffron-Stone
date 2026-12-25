@@ -5,74 +5,399 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saffron & Stone | Restaurant</title>
+
+    <meta name="description"
+        content="Discover delicious Pakistani cuisine at Saffron & Stone. Explore our signature menu and enjoy beautifully prepared meals.">
+
+    <title>Saffron & Stone | Good Food, Great Moments</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <!-- NAVIGATION -->
+    <header class="site-header">
 
-    <header>
-        <p>Saffron & Stone</p>
+        <div class="container site-header__inner">
 
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#hours">Opening Hours</a></li>
-            </ul>
-        </nav>
+            <a href="#home" class="site-brand">
+                Saffron <span>&</span> Stone
+            </a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+
+                <ul class="site-nav__links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#opening-hours">Opening Hours</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
     </header>
 
+
     <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
 
-        <section id="home">
-            <h1>Good Food, Great Moments</h1>
-            <p>Enjoy freshly prepared meals made with quality ingredients and served with care.</p>
-            <button type="button">Explore Our Menu</button>
-        </section>
+            <div class="container hero__inner">
 
-        <section id="about">
-            <h2>About Us</h2>
-            <p>
-                Welcome to Saffron & Stone, a restaurant created
-                for people who appreciate fresh food and memorable dining
-                experiences. We believe every meal should bring people
-                together and make them feel at home.
-            </p>
-        </section>
+                <div class="hero__content">
 
-        <section id="menu">
-            <h2>Our Menu Highlights</h2>
+                    <p class="hero__eyebrow">
+                        WELCOME TO SAFFRON & STONE
+                    </p>
 
-            <section>
-                <h3>Classic Chicken Burger</h3>
-                <p>A juicy chicken burger served with fresh vegetables and our special sauce.</p>
-            </section>
+                    <h1>
+                        Good Food, Great Moments
+                    </h1>
 
-            <section>
-                <h3>Creamy Alfredo Pasta</h3>
-                <p>Rich and creamy pasta prepared with a delicious white sauce.</p>
-            </section>
+                    <p class="hero__description">
+                        Enjoy freshly prepared meals made with
+                        quality ingredients and served with care.
+                        Discover beautiful flavours in every bite.
+                    </p>
 
-            <section>
-                <h3>Margherita Pizza</h3>
-                <p>A freshly baked pizza topped with tomato sauce, mozzarella cheese, and basil.</p>
-            </section>
+                    <a href="#menu" class="primary-button">
+                        Explore Our Menu
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
 
         </section>
+        <!-- MENU SECTION -->
+        <section class="menu-section" id="menu">
 
-        <section id="hours">
-            <h2>Opening Hours</h2>
-            <p>Monday - Friday: 12:00 PM - 10:00 PM</p>
-            <p>Saturday - Sunday: 1:00 PM - 11:00 PM</p>
+            <div class="container">
+
+                <div class="menu-section__heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            OUR SPECIALITIES
+                        </p>
+
+                        <h2>Our Signature Menu</h2>
+
+                    </div>
+
+                    <p class="menu-section__intro">
+                        Carefully prepared dishes, authentic
+                        flavours and fresh ingredients.
+                        Discover something special in every bite.
+                    </p>
+
+                </div>
+
+                <!-- CSS GRID: MENU CARDS -->
+                <div class="menu-grid">
+
+                    <!-- CARD 1 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                FROM THE GRILL
+                            </span>
+
+                            <span class="menu-card__number">01</span>
+
+                        </div>
+
+                        <h3>Ember Chicken Karahi</h3>
+
+                        <p class="menu-card__description">
+                            Tender chicken cooked in a smoky tomato
+                            masala with fresh ginger, green chillies
+                            and fragrant coriander.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 1,650</strong>
+                        </div>
+
+                    </article>
+
+
+        <!-- CARD 2 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                VEGETARIAN
+                            </span>
+
+                            <span class="menu-card__number">02</span>
+
+                        </div>
+
+                        <h3>Saffron Paneer Tikka</h3>
+
+                        <p class="menu-card__description">
+                            Soft paneer cubes marinated in saffron
+                            yoghurt, aromatic spices and fresh lemon,
+                            then grilled until beautifully golden.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 1,250</strong>
+                        </div>
+
+                    </article>
+
+
+         <!-- CARD 3 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                SEAFOOD
+                            </span>
+
+                            <span class="menu-card__number">03</span>
+
+                        </div>
+
+                        <h3>Lahori Charcoal Fish</h3>
+
+                        <p class="menu-card__description">
+                            Fresh fish coated in our signature spice
+                            blend, grilled over charcoal and finished
+                            with a tangy tamarind sauce.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 1,480</strong>
+                        </div>
+
+                    </article>
+
+
+        <!-- CARD 4 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                SLOW COOKED
+                            </span>
+
+                            <span class="menu-card__number">04</span>
+
+                        </div>
+
+                        <h3>Slow Cooked Daal Makhani</h3>
+
+                        <p class="menu-card__description">
+                            Black lentils gently simmered with butter,
+                            cream and a carefully balanced blend of
+                            traditional spices.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 920</strong>
+                        </div>
+
+                    </article>
+
+
+        <!-- CARD 5 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                CHEF'S SPECIAL
+                            </span>
+
+                            <span class="menu-card__number">05</span>
+
+                        </div>
+
+                        <h3>Zafrani Mutton Pulao</h3>
+
+                        <p class="menu-card__description">
+                            Fragrant basmati rice layered with
+                            slow-cooked mutton, delicate saffron
+                            and a selection of toasted spices.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 1,750</strong>
+                        </div>
+
+                    </article>
+
+
+        <!-- CARD 6 -->
+
+                    <article class="menu-card">
+
+                        <div class="menu-card__top">
+
+                            <span class="menu-card__category">
+                                DESSERT
+                            </span>
+
+                            <span class="menu-card__number">06</span>
+
+                        </div>
+
+                        <h3>Rose Pistachio Kulfi</h3>
+
+                        <p class="menu-card__description">
+                            Creamy traditional kulfi with delicate
+                            rose notes and a generous pistachio
+                            finish for a memorable ending.
+                        </p>
+
+                        <div class="menu-card__footer">
+                            <span>PRICE</span>
+                            <strong>PKR 490</strong>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div class="menu-section__bottom">
+
+                    <span>FRESH INGREDIENTS. AUTHENTIC FLAVOURS.</span>
+
+                    <span>06 SIGNATURE DISHES</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about-section" id="about">
+
+            <div class="container about-section__inner">
+
+                <div class="about-section__heading">
+
+                    <p class="section-label">
+                        OUR STORY
+                    </p>
+
+                    <h2>
+                        Good Food, Beautiful Memories
+                    </h2>
+
+                </div>
+
+                <div class="about-section__content">
+
+                    <p>
+                        At Saffron & Stone, we believe that good
+                        food brings people together. Our menu
+                        celebrates the richness of traditional
+                        Pakistani flavours with carefully selected
+                        ingredients and a passion for great taste.
+                    </p>
+
+                    <a href="#menu" class="text-link">
+                        Explore our menu →
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Saffron & Stone. All rights reserved.</p>
-        <p>Fresh food, great moments.</p>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer" id="opening-hours">
+
+        <div class="container">
+
+            <div class="site-footer__main">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="site-brand">
+                        Saffron <span>&</span> Stone
+                    </a>
+
+                    <p>
+                        Good Food, Great Moments.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-hours">
+
+                    <h3>Opening Hours</h3>
+
+                    <p>Monday – Sunday</p>
+
+                    <p>12:00 PM – 11:00 PM</p>
+
+                </div>
+
+
+                <div class="footer-contact">
+
+                    <h3>Explore</h3>
+
+                    <a href="#menu">Our Menu</a>
+
+                    <a href="#about">About Us</a>
+
+                    <a href="#home">Back to Home</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="site-footer__bottom">
+
+                <span>
+                    © 2026 Saffron & Stone. All rights reserved.
+                </span>
+
+                <span>
+                    MADE WITH CARE ♥
+                </span>
+
+            </div>
+
+        </div>
+
     </footer>
 
 </body>
