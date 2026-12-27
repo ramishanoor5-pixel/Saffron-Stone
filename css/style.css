@@ -1,13 +1,4 @@
-
-/* =========================================
-   SAFFRON & STONE
-   DAY 4: MOBILE-FIRST RESPONSIVE DESIGN
-========================================= */
-
-
-/* =========================================
-   1. DESIGN SYSTEM
-========================================= */
+/* DESIGN SYSTEM */
 
 :root {
 
@@ -32,9 +23,7 @@
 }
 
 
-/* =========================================
-   2. RESET AND GLOBAL STYLES
-========================================= */
+/* RESET AND GLOBAL STYLES */
 
 *,
 *::before,
@@ -111,10 +100,9 @@ textarea {
 }
 
 
-/* =========================================
-   3. NAVIGATION
-   MOBILE-FIRST: LINKS STACK CLEANLY
-========================================= */
+/* 
+     NAVIGATION
+   MOBILE-FIRST: LINKS STACK CLEANLY */
 
 .site-header {
 
@@ -239,10 +227,8 @@ textarea {
 }
 
 
-/* =========================================
-   4. HERO SECTION
-   MOBILE-FIRST TYPOGRAPHY
-========================================= */
+/*     HERO SECTION
+   MOBILE-FIRST TYPOGRAPHY */
 
 .hero {
 
@@ -398,9 +384,7 @@ textarea {
 }
 
 
-/* =========================================
-   5. MENU SECTION
-========================================= */
+/* MENU SECTION */
 
 .menu-section {
 
@@ -466,10 +450,8 @@ textarea {
 }
 
 
-/* =========================================
-   6. CSS GRID: MENU CARDS
-   MOBILE DEFAULT: ONE COLUMN
-========================================= */
+/*    CSS GRID: MENU CARDS
+   MOBILE DEFAULT: ONE COLUMN */
 
 .menu-grid {
 
@@ -483,9 +465,7 @@ textarea {
 }
 
 
-/* =========================================
-   7. FLEXBOX: INDIVIDUAL MENU CARDS
-========================================= */
+/* FLEXBOX: INDIVIDUAL MENU CARDS */
 
 .menu-card {
 
@@ -587,10 +567,8 @@ textarea {
 }
 
 
-/* =========================================
-   8. PRICE FOOTER
-   FLEXBOX + AUTO MARGIN
-========================================= */
+/*  PRICE FOOTER
+   FLEXBOX + AUTO MARGIN */
 
 .menu-card__footer {
 
@@ -660,10 +638,8 @@ textarea {
 }
 
 
-/* =========================================
-   9. ABOUT SECTION
-   MOBILE: ONE COLUMN
-========================================= */
+/*  ABOUT SECTION
+   MOBILE: ONE COLUMN */
 
 .about-section {
 
@@ -734,10 +710,8 @@ textarea {
 }
 
 
-/* =========================================
-   10. FOOTER
-   MOBILE: VERTICAL LAYOUT
-========================================= */
+/*      FOOTER
+   MOBILE: VERTICAL LAYOUT */
 
 .site-footer {
 
@@ -846,12 +820,10 @@ textarea {
 }
 
 
-/* =========================================
-   11. TABLET BREAKPOINT
+/* TABLET BREAKPOINT
    481px AND ABOVE
 
-   Menu: TWO COLUMNS
-========================================= */
+   Menu: TWO COLUMNS */
 
 @media (min-width: 481px) {
 
@@ -988,12 +960,10 @@ textarea {
 }
 
 
-/* =========================================
-   12. DESKTOP BREAKPOINT
+/*  DESKTOP BREAKPOINT
    769px AND ABOVE
 
-   Menu: THREE COLUMNS
-========================================= */
+   Menu: THREE COLUMNS */
 
 @media (min-width: 769px) {
 
@@ -1174,9 +1144,7 @@ textarea {
 }
 
 
-/* =========================================
-   13. REDUCED MOTION ACCESSIBILITY
-========================================= */
+/* REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
